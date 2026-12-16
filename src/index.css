@@ -1,0 +1,91 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bruma-paper: #efece6;
+    --bruma-paper-soft: #f6f4ef;
+    --bruma-ink: #141612;
+    --bruma-ink-muted: #4e5347;
+    --bruma-moss: #5b6936;
+    --bruma-moss-dark: #2f381a;
+    --bruma-blush: #e7c2bb;
+    --bruma-blush-deep: #d39f95;
+    --bruma-mauve: #8c6278;
+    --bruma-border: rgba(20, 22, 18, 0.12);
+  }
+
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--bruma-paper);
+    color: var(--bruma-ink);
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  body {
+    margin: 0;
+    background-color: var(--bruma-paper);
+    color: var(--bruma-ink);
+    overflow-x: hidden;
+  }
+}
+
+.font-script {
+  font-family: 'Yellowtail', cursive;
+}
+
+.font-mono-stamp {
+  font-family: 'Space Mono', monospace;
+}
+
+.font-sans-body {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+/* Signature outlined blush-pink vintage script from the attached poster */
+.bruma-script-outline {
+  font-family: 'Yellowtail', cursive;
+  color: #e7c2bb;
+  -webkit-text-stroke: 2.2px #141612;
+  paint-order: stroke fill;
+  text-shadow: 2px 3px 0px rgba(20, 22, 18, 0.16);
+}
+
+.bruma-script-outline-lg {
+  font-family: 'Yellowtail', cursive;
+  color: #e7c2bb;
+  -webkit-text-stroke: 3.5px #141612;
+  paint-order: stroke fill;
+  text-shadow: 3px 4px 0px rgba(20, 22, 18, 0.22);
+}
+
+/* Vintage paper grain + subtle editorial fiber texture */
+.vintage-paper-surface {
+  background-color: #efece6;
+  background-image:
+    radial-gradient(rgba(20, 22, 18, 0.045) 0.7px, transparent 0.7px),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.35) 0%, rgba(226, 220, 209, 0.25) 100%);
+  background-size: 16px 16px, 100% 100%;
+}
+
+/* Vintage halftone screen pattern matching the top botanical photography */
+.halftone-overlay {
+  background-image: radial-gradient(rgba(14, 16, 12, 0.34) 1.1px, transparent 1.1px);
+  background-size: 4px 4px;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

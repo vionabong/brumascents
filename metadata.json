@@ -1,0 +1,6 @@
+{
+  "name": "Bruma — Lilin Aromaterapi Daur Ulang",
+  "description": "Toko online resmi Bruma: lilin aromaterapi minimalis berbahan dasar minyak jelantah terolah dengan nuansa mistis, menenangkan, dan berkelanjutan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
